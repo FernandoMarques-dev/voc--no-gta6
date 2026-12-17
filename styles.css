@@ -19,15 +19,18 @@ body {
     background-position: center;
     margin: 0;
     overflow-x: hidden;
+    min-height: 100dvh;
+    position: relative;
 }
 
 .nome {
     color:#ff1dbb;
-    font-size: 500px;
+    font-size: clamp(60px, 14vw, 220px;
     position: absolute;
-    bottom: 700px;
+    top: 20px;
     text-align: center;
     width: 100%;
+    z-index: 1;
 }
 
 .personagem {
@@ -35,14 +38,18 @@ body {
     bottom: 0;
     left: 0;
     right: 0;
-    height: 900px;
+    height: min(88dvh, 900px);
+    width: auto;
     margin: auto;
+    margin: auto;
+    z-index: 2;
 }
 
 .textos {
     position: absolute;
-    bottom: 40px;
+    bottom: 130px;
     left: 40px;
+    z-index: 3;
 }
 
 .selecione {
@@ -51,9 +58,9 @@ body {
 }
 
 .jogo {
-    font-size: 72px;
+    font-size: clamp(40px, 6vw, 72px);
     color: #ffffff;
-
+    line-height: 1;
 }
 
 .selecione-voce {
@@ -63,12 +70,13 @@ body {
 
 .menu {
     position: absolute;
-    bottom: 60px;
+    bottom: 30px;
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
-    gap: 1%
+    gap: 12%;
+    z-index: 3;
 }
 
 .avatar {
@@ -95,4 +103,36 @@ body {
 }
 
 @media (max-width: 768px){
+    .personagem {
+        height: 74dvh;
+    }
+
+    .textos {
+        left: 16px;
+        right: 16px;
+        bottom: 115px;
+        text-align: center;
+    }
+
+    .selecione {
+        font-size: 20px;
+    }
+
+    .selecione-voce {
+        font-size: 13px;
+    }
+
+    .menu {
+        bottom: 20px;
+        gap: 10px;
+    }
+
+    .avatar {
+        width: 56px;
+        height: 56px;
+    }
+
+    .voce {
+        padding: 18px;
+    }    
 }
