@@ -73,6 +73,14 @@ body {
     border: 2px solid #ffffff;
 }
 
+.conteiner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20 px;
+    box-sizing: border-box;
+}
+
 .voce {
     background-color: #ffda34;
     padding: 25px;
