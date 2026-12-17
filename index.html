@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h1 class="nome">Lucia</h1>
+
+    <img class="personagem" src="IMG/lucia.png">
+
+    <div class="textos">
+
+        <p class="selecione">Selecione seu personagem</p>
+        <h1 class="jogo">Não é só<br>um jogo</h1>
+        <p class="selecione-voce">Escolha uma lenda de Vice City. Ou tire uma selfie e vire uma</p>
+
+    </div>
+
+    <div class="menu">
+
+        <img onclick="EscolherPersonagem('Lucia', 'IMG/lucia.png', '#ff1dbb')" class="avatar" src="IMG/lucia.png">
+
+        <img onclick="EscolherPersonagem('Jason', 'IMG/jason.png', '#00b2c9')" class="avatar" src="IMG/jason.png">
+
+        <img onclick="EscolherPersonagem('C.J', 'IMG/cj.png', '#7ed37e')" class="avatar" src="IMG/cj.png">
+
+        <label class="voce">📸
+
+            <input type="file" accept="image/*" hidden onchange="lerfoto(this)">
+
+        </label>
+
+    </div>
+
+</body>
+<script src="https://js.puter.com/v2/"></script>
+<script src="scripts.js">
+
+</script>
+
+</html>
