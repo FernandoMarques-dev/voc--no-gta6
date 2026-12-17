@@ -1,80 +1,47 @@
-*{
-    margin: 0;
-    box-sizing: border-box;
-    font-family: "Bangers", system-ui;
-}
+/* Só vale em telas de até 768px (celulares). O notebook continua igual */
+@media (max-width: 768px) {
 
-html {
-    height: 100%;
-}
+    .nome {
+        font-size: 32vw;   /* era 500px: agora acompanha a largura do celular */
+        bottom: 54vh;      /* era 700px: mesma proporção em relação ao personagem */
+    }
 
-body {
-    background-image: url("background2.jpg");
-    background-size: cover;
-    background-position: center;
-}
+    .personagem {
+        height: 70vh;      /* era 900px: agora acompanha a altura do celular */
+        width: auto;       /* largura segue a altura, sem deformar */
+        max-width: 100%;   /* não passa da largura da tela */
+        object-fit: contain; /* mantém a proporção da imagem */
+    }
 
-.nome {
-    color:#ff1dbb;
-    font-size: 500px;
-    position: absolute;
-    bottom: 700px;
-    text-align: center;
-    width: 100%;
-}
+    .textos {
+        left: 20px;        /* era 40px: mesma posição (canto esquerdo), mais perto da borda */
+        bottom: 100px;     /* era 40px: sobe só o suficiente para ficar acima do menu */
+    }
 
-.personagem {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 900px;
-    margin: auto;
-}
+    .selecione {
+        font-size: 16px;   /* era 26px */
+    }
 
-.textos {
-    position: absolute;
-    bottom: 40px;
-    left: 40px;
-}
+    .jogo {
+        font-size: 40px;   /* era 72px */
+    }
 
-.selecione {
-    font-size: 26px;
-    color: #ffda34;
-}
+    .selecione-voce {
+        font-size: 11px;   /* era 15px */
+        max-width: 220px;  /* quebra o texto em linhas para não ocupar a tela toda */
+    }
 
-.jogo {
-    font-size: 72px;
-    color: #ffffff;
+    .menu {
+        bottom: 25px;      /* era 60px: mesma posição (centro embaixo), mais perto da borda */
+        gap: 10px;         /* espaço fixo entre os botões (1% de tela pequena é quase nada) */
+    }
 
-}
+    .avatar {
+        width: 50px;       /* era 70px */
+        height: 50px;
+    }
 
-.selecione-voce {
-    font-size: 15px;
-    color: #ffffff;
-}
-
-.menu {
-    position: absolute;
-    bottom: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    gap: 1%
-}
-
-.avatar {
-    width: 70px;
-    height: 70px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: top;
-    border: 2px solid #ffffff;
-}
-
-.voce {
-    background-color: #ffda34;
-    padding: 25px;
-    border-radius: 50%
+    .voce {
+        padding: 15px;     /* era 25px: bolinha amarela proporcional ao avatar menor */
+    }
 }
