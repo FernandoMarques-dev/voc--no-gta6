@@ -77,7 +77,7 @@ body {
 .voce {
     background-color: #8f000000;
     padding: 25px;
-    border-radius: 50%
+    border-radius: 50%;
 }
 
 @media (max-width: 768px) {
@@ -122,7 +122,7 @@ body {
 
     .voce {
         padding: 5px;
-        border-radius: 50%
+        border-radius: 50%;
     }
 
 }
