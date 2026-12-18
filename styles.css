@@ -9,9 +9,10 @@ html {
 }
 
 body {
-    background-image: url("background2.jpg");
-    background-size: cover;
-    background-position: center;
+    background-image: url("img/background2.jpg");
+    background-size:auto;
+    background-position:right;
+    background-origin: content-box;
 }
 
 .nome {
@@ -40,7 +41,7 @@ body {
 
 .selecione {
     font-size: 26px;
-    color: #ffda34;
+    color: #ffd000;
 }
 
 .jogo {
@@ -74,7 +75,54 @@ body {
 }
 
 .voce {
-    background-color: #ffda34;
+    background-color: #8f000000;
     padding: 25px;
     border-radius: 50%
+}
+
+@media (max-width: 768px) {
+    .nome {
+        font-size: 100px;
+        bottom: 350px;
+    }
+
+    .personagem {
+        height: 380px;
+    }
+
+    .textos {
+        bottom: 10px;
+        left: 10px;
+    }
+
+    .selecione {
+        font-size: 10px;
+    }
+
+    .jogo {
+        font-size: 30px;
+    }
+
+    .selecione-voce {
+        font-size: 10px;
+    }
+
+    .menu {
+        bottom: 280px;
+        gap: 2%;
+        font-size:25px;
+        display: grid;
+        width:min-content;
+    }
+
+    .avatar {
+        width: 40px;
+        height: 50px;
+    }
+
+    .voce {
+        padding: 5px;
+        border-radius: 50%
+    }
+
 }
